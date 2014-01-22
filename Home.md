@@ -1,1 +1,3 @@
-Welcome to the ruby-korea.github.io wiki!
+### 목차
+- [번역할만한 문서들](번역할만한 문서들)
+- [기여하기](기여하기)
